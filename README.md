@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=HARFHO&fontSize=90&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Software%20Developer%20%7C%20Automation%20%26%20Backend%20Systems&descAlignY=60&descSize=20" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=HARFHO&fontSize=80&fontColor=ffffff&animation=twinkling&fontAlignY=35" alt="header" />
 </div>
 
 <div align="center">
@@ -73,9 +73,6 @@ I like building backend systems, automation tools, and performance-focused apps.
   <a href="https://github.com/Harfho/cast-to-tv">
     <img src="https://gitshine.com/api/pin?username=Harfho&repo=cast-to-tv&theme=tokyonight&hide_border=true" alt="cast-to-tv" />
   </a>
-  <a href="https://github.com/Harfho/binance-captcha-solver">
-    <img src="https://gitshine.com/api/pin?username=Harfho&repo=binance-captcha-solver&theme=tokyonight&hide_border=true" alt="binance-captcha-solver" />
-  </a>
   <a href="https://github.com/Harfho/Gesture-Controlled-Virtual-Mouse">
     <img src="https://gitshine.com/api/pin?username=Harfho&repo=Gesture-Controlled-Virtual-Mouse&theme=tokyonight&hide_border=true" alt="Gesture-Controlled-Virtual-Mouse" />
   </a>
@@ -120,7 +117,7 @@ I like building backend systems, automation tools, and performance-focused apps.
 <br/>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer" alt="footer" />
 </div>
 
 <div align="center">
