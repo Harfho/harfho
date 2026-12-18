@@ -42,7 +42,7 @@ I like building backend systems, automation tools, and performance-focused apps.
 ## 🛠️ Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,js,ts,nodejs,linux,git,docker,postgres,redis,nginx&theme=dark&perline=6" alt="Tech stack" />
+  <img src="https://skillicons.dev/icons?i=python,rust,javascript,typescript,nodejs,react,nextjs,html,css,tailwindcss,linux,windows,git,docker,postgresql,redis,nginx,mongodb,mysql,bash,c,cpp,golang,fastapi,flask,django,expressjs,aws,github&theme=dark&perline=8" alt="Tech stack" />
 </div>
 
 ---
